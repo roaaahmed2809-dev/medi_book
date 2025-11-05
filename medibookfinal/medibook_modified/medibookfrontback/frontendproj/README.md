@@ -1,0 +1,1 @@
+Frontend expanded: run `npm install` then `npm run dev`. Ensure backend at http://localhost:5000 is running.
